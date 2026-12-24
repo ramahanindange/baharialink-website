@@ -508,6 +508,40 @@ body.onmain:not(.shown) .hwm small,body.onmain:not(.shown) .hcue{opacity:0!impor
  #channels .cx-a svg{width:38px!important;height:38px!important;padding:9px}
  #channels .cx-badge{margin-left:0;grid-row:1;justify-self:end}
 }
+</style><style>
+.rts{background:#F4F8FC;border-top:1px solid #E3E8EF;border-bottom:1px solid #E3E8EF}
+.rts-in{max-width:1240px;margin:0 auto;padding:110px 24px 96px}
+.rts-hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:18px 48px;margin-bottom:40px}
+.rts-e{display:block;font:700 13px Lato,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#0A7FD9;margin-bottom:12px}
+.rts-h{margin:0;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:clamp(40px,4.6vw,66px);line-height:.95;text-transform:uppercase;color:#0B2F5B}
+.rts-p{margin:0;max-width:440px;font-size:16.5px;line-height:1.65;color:#4A5B73}
+.rts-scale{display:flex;align-items:center;gap:16px;margin-bottom:22px;font:700 11.5px Lato,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#6B7B90}
+.rts-bar{flex:1;height:6px;border-radius:6px;background:#E1E8F0;overflow:hidden}
+.rts-bar b{display:block;height:100%;width:100%;background:linear-gradient(90deg,#D71920 0%,#F08A24 33%,#0A7FD9 66%,#7CC2F0 100%);transform:scaleX(0);transform-origin:left;transition:transform 1.6s cubic-bezier(.16,.84,.24,1)}
+.rts.on .rts-bar b{transform:scaleX(1)}
+.rts-g{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.rt{--c:#0A7FD9;background:#fff;border-radius:12px;padding:26px 24px 26px;box-shadow:0 1px 0 #E3E9F0,0 14px 34px rgba(11,47,91,.07);border-top:6px solid var(--c);display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.16,.84,.24,1),box-shadow .35s}
+.rt:hover{transform:translateY(-6px);box-shadow:0 1px 0 #E3E9F0,0 24px 48px rgba(11,47,91,.13)}
+.rt-crit{--c:#D71920}.rt-urg{--c:#F08A24}.rt-std{--c:#0A7FD9}.rt-inf{--c:#5FB0E8}
+.rt-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.rt-lab{display:inline-flex;align-items:center;gap:8px;font:800 12px Lato,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#0B2F5B}
+.rt-lab i{width:10px;height:10px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px color-mix(in srgb,var(--c) 18%,transparent)}
+.rt-crit .rt-lab i{animation:rtp 1.6s ease-in-out infinite}
+@keyframes rtp{50%{box-shadow:0 0 0 8px color-mix(in srgb,var(--c) 10%,transparent)}}
+.rt-n{font:700 14px "Barlow Condensed",sans-serif;color:#9AABBF;letter-spacing:.08em}
+.rt-big{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:clamp(52px,5vw,74px);line-height:.9;text-transform:uppercase;color:var(--c)}
+.rt-inf .rt-big{color:#2E8FD3}
+.rt-sub{margin-top:8px;font-size:13.5px;color:#5B6B82;padding-bottom:18px;border-bottom:1px solid #E6ECF2}
+.rt dl{margin:16px 0 0;display:grid;gap:4px}
+.rt dt{font:800 11px Lato,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8A9AAE;margin-top:8px}
+.rt dt:first-child{margin-top:0}
+.rt dd{margin:0;font-size:14.5px;line-height:1.55;color:#22303F}
+.rt-sos{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:9px 14px;border-radius:999px;background:#FDECEC;color:#B5131A!important;font:800 13px Lato,sans-serif;text-decoration:none}
+.rt-sos:hover{background:#D71920;color:#fff!important}
+.rts-note{margin:28px 0 0;font-size:13px;color:#6B7B90}
+@media (max-width:1050px){.rts-g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.rts-in{padding:76px 20px 70px}.rts-g{grid-template-columns:minmax(0,1fr);gap:14px}.rts-scale{display:none}.rt{padding:22px 20px}.rt-big{font-size:56px}}
+@media (prefers-reduced-motion:reduce){.rts-bar b{transform:none}.rt-crit .rt-lab i{animation:none}}
 </style></head><body><div class="curt" aria-hidden="true"></div><div class="gutil"><span class="gl">Dar es Salaam · Zanzibar</span><span class="gr"><a href="tel:+255752212155" class="gem"><span class="gemw">Call MEO</span><span class="gemm">Call MEO</span>: +255 752 212 155</a><button type="button" class="glang" onclick="toggleLang()" aria-label="Switch language"><span data-k="langLabel">Kiswahili</span></button><button type="button" class="gsr" aria-label="Search" onclick="var q=prompt('Search BahariaLink');if(q)findText(q)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button></span></div>
 <header class="gbar" id="gbar"><a href="#Main" class="glogo"><img src="assets/cae9d21a27a3.png" alt="BahariaLink logo" width="54" height="54"><span class="cond glname">BAHARIA<span>LINK</span></span><span class="gtag">Connecting seafarers<br>to the right help</span></a>
 <button type="button" class="gtog" aria-label="Menu" aria-expanded="false" onclick="var o=document.getElementById('gbar').classList.toggle('open');this.setAttribute('aria-expanded',o)"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="gi1" d="M3 6h18M3 12h18M3 18h18"/><path class="gi2" d="M5 5l14 14M19 5L5 19"/></svg></button>
@@ -579,39 +613,9 @@ body.onmain:not(.shown) .hwm small,body.onmain:not(.shown) .hcue{opacity:0!impor
 </div>
 </section>
 
-<section id="main-response-times" style="background: #FFFFFF; border-top: 1px solid #E3E8EF; border-bottom: 1px solid #E3E8EF">
-<div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px 76px">
-<div style="display: flex; flex-wrap: wrap; gap: 8px 40px; align-items: baseline; justify-content: space-between; margin-bottom: 36px">
-<h2 style="margin: 0; font-size: 38px; line-height: 1.1; text-transform: none; color: #222528">How quickly we respond</h2>
-<p style="margin: 0; font-size: 15px; color: #5B6B82; max-width: 460px; line-height: 1.6">Every request is checked by a person and sorted by risk. These are the standards our navigators work to.</p></div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); row-gap: 28px">
-<div style="padding: 4px 28px 8px;  display: flex; flex-direction: column; gap: 6px">
-<span style="font-size: 13px; font-weight: 700; color: #222528">If a life is at risk</span>
-<span style="font-family: 'Barlow Condensed', sans-serif; font-size: 50px; font-weight: 600; line-height: 1; color: #0A7FD9; margin-top: 6px">Now</span>
-<span style="font-size: 13px; color: #5B6B82; min-height: 18px">straight to emergency help, never queued</span>
-<p style="margin: 12px 0 0; font-size: 15px; line-height: 1.55; color: #222528">Threat to life, an acute medical emergency, self-harm or violence.</p>
-<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #5B6B82">We signpost emergency services at once and escalate under our safeguarding procedure.</p></div>
-<div style="padding: 4px 28px 8px; border-left: 1px solid #D5DDE5; display: flex; flex-direction: column; gap: 6px">
-<span style="font-size: 13px; font-weight: 700; color: #222528">Urgent</span>
-<span style="font-family: 'Barlow Condensed', sans-serif; font-size: 50px; font-weight: 600; line-height: 1; color: #0A7FD9; margin-top: 6px">1 day</span>
-<span style="font-size: 13px; color: #5B6B82; min-height: 18px">one business day</span>
-<p style="margin: 12px 0 0; font-size: 15px; line-height: 1.55; color: #222528">Abandonment, urgent repatriation, no access to basic needs, serious harassment or a major injury.</p>
-<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #5B6B82">A navigator reviews the case, makes a warm referral and follows it actively.</p></div>
-<div style="padding: 4px 28px 8px; border-left: 1px solid #D5DDE5; display: flex; flex-direction: column; gap: 6px">
-<span style="font-size: 13px; font-weight: 700; color: #222528">Standard</span>
-<span style="font-family: 'Barlow Condensed', sans-serif; font-size: 50px; font-weight: 600; line-height: 1; color: #0A7FD9; margin-top: 6px">3 days</span>
-<span style="font-size: 13px; color: #5B6B82; min-height: 18px">three business days</span>
-<p style="margin: 12px 0 0; font-size: 15px; line-height: 1.55; color: #222528">A wage or contract dispute, recruitment problems, documents, a non-urgent health need or a family concern.</p>
-<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #5B6B82">A navigator reviews it and refers you, or points you to a checked self-help route.</p></div>
-<div style="padding: 4px 28px 8px; border-left: 1px solid #D5DDE5; display: flex; flex-direction: column; gap: 6px">
-<span style="font-size: 13px; font-weight: 700; color: #222528">Information</span>
-<span style="font-family: 'Barlow Condensed', sans-serif; font-size: 50px; font-weight: 600; line-height: 1; color: #0A7FD9; margin-top: 6px">Any time</span>
-<span style="font-size: 13px; color: #5B6B82; min-height: 18px">in Kiswahili or English</span>
-<p style="margin: 12px 0 0; font-size: 15px; line-height: 1.55; color: #222528">Your rights, training options, family preparedness, career change.</p>
-<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #5B6B82">Read our guides yourself, or ask a navigator if you want help.</p></div>
-</div>
-<p style="margin: 32px 0 0; font-size: 13px; color: #5B6B82">Coverage hours and the after-hours route for critical cases are confirmed at launch.</p>
-</div></section>
+<section id="main-response-times" class="rts"><div class="rts-in"><div class="rts-hd"><div><span class="rts-e">Service standards</span><h2 class="rts-h">How quickly we respond</h2></div><p class="rts-p">Every request is checked by a person and sorted by risk. These are the standards our navigators work to.</p></div>
+<div class="rts-scale" aria-hidden="true"><span>Highest risk</span><div class="rts-bar"><b></b></div><span>Lowest risk</span></div>
+<div class="rts-g"><article class="rt rt-crit"><div class="rt-top"><span class="rt-lab"><i></i>If a life is at risk</span><span class="rt-n">01</span></div><div class="rt-big">Now</div><div class="rt-sub">straight to emergency help, never queued</div><dl><dt>When</dt><dd>Threat to life, an acute medical emergency, self-harm or violence.</dd><dt>What we do</dt><dd>We signpost emergency services at once and escalate under our safeguarding procedure.</dd></dl><a class="rt-sos" href="tel:112">Emergency services: 112</a></article><article class="rt rt-urg"><div class="rt-top"><span class="rt-lab"><i></i>Urgent</span><span class="rt-n">02</span></div><div class="rt-big">1 day</div><div class="rt-sub">one business day</div><dl><dt>When</dt><dd>Abandonment, urgent repatriation, no access to basic needs, serious harassment or a major injury.</dd><dt>What we do</dt><dd>A navigator reviews the case, makes a warm referral and follows it actively.</dd></dl></article><article class="rt rt-std"><div class="rt-top"><span class="rt-lab"><i></i>Standard</span><span class="rt-n">03</span></div><div class="rt-big">3 days</div><div class="rt-sub">three business days</div><dl><dt>When</dt><dd>A wage or contract dispute, recruitment problems, documents, a non-urgent health need or a family concern.</dd><dt>What we do</dt><dd>A navigator reviews it and refers you, or points you to a checked self-help route.</dd></dl></article><article class="rt rt-inf"><div class="rt-top"><span class="rt-lab"><i></i>Information</span><span class="rt-n">04</span></div><div class="rt-big">Any time</div><div class="rt-sub">in Kiswahili or English</div><dl><dt>When</dt><dd>Your rights, training options, family preparedness, career change.</dd><dt>What we do</dt><dd>Read our guides yourself, or ask a navigator if you want help.</dd></dl></article></div><p class="rts-note">Coverage hours and the after-hours route for critical cases are confirmed at launch.</p></div></section>
 
 <section id="survey" style="background: #222528; color: #FFFFFF">
 <div style="max-width: 1240px; margin: 0 auto; padding: 72px 24px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between">
@@ -922,4 +926,4 @@ if(!('IntersectionObserver' in window)){its.forEach(function(i){i.classList.add(
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&e.intersectionRatio>.35)e.target.classList.add('vin');else if(!e.isIntersecting&&e.boundingClientRect.top>0)e.target.classList.remove('vin')})},{threshold:[0,.35]});
 its.forEach(function(i){io.observe(i)});
 })();
-</script></body></html>
+</script><script>(function(){var r=document.querySelector('.rts');if(!r)return;if(!('IntersectionObserver' in window)){r.classList.add('on');return}new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)r.classList.add('on');else if(e.boundingClientRect.top>0)r.classList.remove('on')})},{threshold:.25}).observe(r)})();</script></body></html>
